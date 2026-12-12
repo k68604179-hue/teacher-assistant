@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="fa" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>دستیار هوشمند معلم</title>
+<meta name="claude:search" content="جعبه ابزار هوشمند معلمان: تخته هوشمند با قلم، اشکال، متن، ضبط و ذخیره‌ی تصویر و ویدیو، مدیریت کلاس شامل دانش‌آموزان، حضور و غیاب، تکالیف، پرسش کلاسی و خروجی اکسل، انتخاب پایه از اول تا ششم. فارسی و راست‌چین با ظاهر رنگارنگ و سه‌بعدی.">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Vazirmatn:wght@400;700;900&display=swap">
+<style>
+:root{--bg:#eef2f7;--cd:#fffdf9;--tx:#16324a;--mu:#6b7c8d;--pri:#1d5c83;--ac:#14a38b;--ln:#e3e8ee;--hd:#141f33;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media(prefers-color-scheme:dark){:root:not([data-theme=light]){--bg:#0f1722;--cd:#1a2432;--tx:#e8f0f8;--mu:#9fb0c0;--ln:#2a3646;color-scheme:dark}}
+:root[data-theme=dark]{--bg:#0f1722;--cd:#1a2432;--tx:#e8f0f8;--mu:#9fb0c0;--ln:#2a3646;color-scheme:dark}
+*{box-sizing:border-box}html{scroll-padding-top:env(safe-area-inset-top,0px)}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:Vazirmatn,Tahoma,sans-serif;background-image:radial-gradient(circle at 90% 0,#c9b8f533,transparent 40%),radial-gradient(circle at 0 40%,#14a38b22,transparent 40%)}
+.top{position:sticky;top:env(safe-area-inset-top,0px);z-index:20;background:var(--hd);color:#fff;display:flex;align-items:center;gap:8px;padding:10px 12px;box-shadow:0 4px 14px #0005}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--hd);z-index:30}
+.top h1{font-size:17px;margin:0;font-weight:900}.top small{color:#9fb0c0;font-size:12px}.top .t{flex:1}
+.ib{width:42px;height:42px;border:0;border-radius:14px;color:#fff;font-size:18px;box-shadow:0 4px 0 #0006;cursor:pointer;font-family:inherit}
+.ib:active,.b:active{transform:translateY(3px);box-shadow:none}
+main{max-width:900px;margin:auto;padding:14px}
+.cd{background:var(--cd);border-radius:26px;padding:18px;margin-bottom:16px;box-shadow:0 8px 24px #1d5c8318;border:1px solid var(--ln)}
+.b{background:var(--pri);color:#fff;border:0;border-radius:14px;padding:10px 16px;font:700 14px Vazirmatn,sans-serif;box-shadow:0 4px 0 #0a3550;cursor:pointer;text-decoration:none;display:inline-block}
+.b.g{background:var(--cd);color:var(--tx);border:1px solid var(--ln);box-shadow:0 3px 0 var(--ln)}.b.r{background:#e11d48;box-shadow:0 4px 0 #8f1234}.b.on{background:var(--ac);color:#fff;box-shadow:0 4px 0 #0b6b5a}
+input,select,textarea{font:inherit;color:var(--tx);background:var(--cd);border:1px solid var(--ln);border-radius:14px;padding:10px 12px;width:100%}
+.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin-top:10px}.row>input{flex:1;min-width:140px;width:auto}
+h2{margin:0 0 6px;font-size:22px;font-weight:900}h3{margin:0 0 8px}.s{color:var(--mu);font-size:13px;line-height:1.9}
+.hero h2{font-size:30px;line-height:1.5;background:linear-gradient(90deg,#1d5c83,#7c5cf0);-webkit-background-clip:text;background-clip:text;color:transparent}
+.ico{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;font-size:36px;color:#fff;box-shadow:0 8px 0 #0004,0 14px 24px #0003;margin-bottom:12px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:10px}
+.tl{background:var(--cd);border:1px solid var(--ln);border-radius:20px;padding:14px;text-align:center;cursor:pointer;font-weight:700}.tl span{font-size:30px;display:block}
+.st{border:1px solid var(--ln);border-radius:18px;padding:12px;text-align:center}.st b{display:block;font-size:22px;color:var(--ac)}
+.li{display:flex;align-items:center;gap:8px;border:1px solid var(--ln);border-radius:16px;padding:8px 12px;margin-top:8px;background:var(--cd)}.li .n{flex:1}
+.av{width:38px;height:38px;border-radius:50%;background:#7c7cf0;color:#fff;display:grid;place-items:center;font-weight:700}
+.tabs{display:flex;gap:8px;overflow-x:auto;padding:4px 2px 10px}.tabs .b{white-space:nowrap}
+.sb{min-width:38px;padding:8px;border-radius:12px}
+.ft{text-align:center;font-size:14px}.ft b{color:var(--pri);font-size:16px;font-weight:900}
+table{width:100%;border-collapse:collapse;font-size:13px}td,th{border-bottom:1px solid var(--ln);padding:6px;text-align:center}
+.mo{position:fixed;inset:0;background:#000a;z-index:50;display:grid;place-items:center;padding:14px}
+.bx{background:var(--cd);border-radius:24px;padding:18px;width:min(520px,100%);max-height:88dvh;overflow:auto}.bx img,.bx video{max-width:100%;border-radius:12px}
+.tt{position:fixed;bottom:calc(20px + env(safe-area-inset-bottom,0px));left:50%;transform:translateX(-50%);background:#111c;color:#fff;padding:10px 18px;border-radius:30px;z-index:60}
+.v{display:none}.v.on{display:block}
+#board.on{display:flex;flex-direction:column;height:calc(100dvh - 66px - env(safe-area-inset-top,0px));max-width:none;padding:6px}
+.bar{display:flex;gap:6px;align-items:center;overflow-x:auto;padding:4px 0}.bar>*{flex:none}.bar select{width:auto}
+.cl{width:34px;height:34px;border-radius:50%;border:3px solid #fff;box-shadow:0 0 0 1px #8888;cursor:pointer}.cl.on{box-shadow:0 0 0 3px var(--pri)}
+.bw{flex:1;display:flex;gap:6px;min-height:0}
+.cw{flex:1;overflow:auto;border-radius:18px;background:#e9ecf3;padding:8px;position:relative}
+canvas{display:block;width:100%;background:#fff;border-radius:12px;box-shadow:0 4px 18px #0003;touch-action:none}canvas.pan{touch-action:auto}.cw.wide canvas{width:180%}
+.tc{flex:none;display:flex;flex-direction:column;gap:6px;overflow-y:auto;padding:6px;background:var(--cd);border:1px solid var(--ln);border-radius:18px}.tc button{width:48px;height:48px;border-radius:14px;border:1px solid var(--ln);background:var(--cd);color:var(--tx);font-size:21px;box-shadow:0 3px 0 var(--ln)}.tc button.on{background:var(--ac);color:#fff}
+.rec{animation:bl 1s infinite}@keyframes bl{50%{opacity:.4}}
+.gl{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:10px}.gl img,.gl video{width:100%;border-radius:12px;border:1px solid var(--ln);background:#000}
+@media print{.top{display:none}}
+</style>
+</head>
+<body>
+<header class="top">
+<div style="font-size:34px">📚</div>
+<div class="t"><h1>جعبه ابزار هوشمند معلمان</h1><small>طراح: گروه تولید محتوای استان ایلام</small></div>
+<button class="ib" style="background:#4b5563" data-a="home" title="خانه">🏠</button>
+<button class="ib" style="background:#7c3aed" data-a="fs" title="تمام‌صفحه">⛶</button>
+<button class="ib" style="background:#0891b2" data-a="notes" title="یادداشت">📋</button>
+<button class="ib" style="background:#e11d48;width:auto;padding:0 12px" data-a="heart"><span id="hc">0</span> ❤️</button>
+</header>
+
+<main id="home" class="v on">
+<section class="cd" style="background:linear-gradient(135deg,#e6f6f3,#ece8fb)">
+<div style="display:flex;gap:14px;align-items:center"><div class="ico" style="background:linear-gradient(#34c9a8,#14796b);margin:0">🎓</div>
+<div><h3 id="hi" style="margin:0"></h3><div class="s" id="hs"></div></div></div>
+<div class="row"><span class="b g" id="dt"></span><button class="b g" data-a="prof">✏️ ویرایش مشخصات</button></div>
+</section>
+<section class="hero" style="padding:8px 6px"><h2>یک تخته، بی‌نهایت امکان برای تدریس خلاقانه</h2>
+<p class="s">پایه را انتخاب کنید تا کلاس‌های همان پایه نمایش داده شوند؛ بقیه‌ی ابزارها هم در دسترس می‌مانند.</p>
+<select id="gs" aria-label="پایه"></select></section>
+<section class="cd" style="margin-top:14px"><div class="ico" style="background:linear-gradient(#2a9fd6,#1d5c83)">🖥️</div>
+<h2>تخته هوشمند تدریس</h2><p class="s">قلم، هایلایتر، اشکال، متن، خط‌کش، لیزر، صفحات متعدد، ضبط صفحه و ذخیره در گالری.</p>
+<button class="b" data-a="go" data-v="board">ورود به تخته</button></section>
+<section class="cd"><div class="ico" style="background:linear-gradient(#fbab2e,#e0720b)">👥</div>
+<h2>مدیریت کلاس</h2><p class="s">ثبت نام دانش‌آموزان، حضور و غیاب، تیک تکالیف، گزارش و خروجی اکسل.</p>
+<button class="b" data-a="go" data-v="class">ورود به مدیریت کلاس</button></section>
+<section class="cd"><h3>📌 چک‌لیست و یادداشت امروز معلم</h3>
+<div class="row"><input id="ni" placeholder="یادداشت یا کار امروز؛ مثلاً گرفتن پرسش کسرها…"><button class="b" data-a="nadd">+ ثبت</button><button class="b g" data-a="nclr">پاک‌کردن انجام‌شده‌ها</button></div>
+<div id="nl"></div></section>
+<section class="cd"><h3>🏫 نمای سریع کلاس فعال</h3><div class="s" id="qc"></div><div class="grid" id="qs" style="margin-top:8px"></div></section>
+<section class="cd"><h3>🧰 ابزارهای کمکی</h3><div class="grid">
+<div class="tl" data-a="timer"><span>⏱️</span>تایمر کلاس</div><div class="tl" data-a="rand"><span>🎲</span>انتخاب تصادفی</div>
+<div class="tl" data-a="go" data-v="gallery"><span>🖼️</span>گالری ذخیره‌ها</div><div class="tl" data-a="theme"><span>🌗</span>روشن / تیره</div></div></section>
+<footer class="cd ft">✦ طراح آموزشی: <b>گروه تولید محتوای استان ایلام</b></footer>
+</main>
+
+<main id="board" class="v">
+<div class="bar"><button class="b g" data-a="home">→ بازگشت</button><button class="b" data-a="save">💾 ذخیره</button><button class="b r" id="rb" data-a="rec">⏺ ضبط صفحه</button>
+<button class="b g" data-a="undo">↶</button><button class="b g" data-a="redo">↷</button>
+<select id="fn"><option>Vazirmatn</option><option>Tahoma</option><option>Arial</option><option>serif</option><option>cursive</option></select><span id="cs" style="display:flex;gap:6px"></span></div>
+<div class="bw"><div class="tc" id="tc"></div><div class="cw" id="cw"><canvas id="cv"></canvas></div></div>
+
+<div class="bar"><button class="b g" data-a="pp">‹</button><b id="pn">۱/۱</b><button class="b g" data-a="np">›</button><button class="b g" data-a="addp">+ صفحه</button><button class="b g" data-a="wide">↔ عرض صفحه</button><button class="b g" data-a="pan">✋ اسکرول</button><span class="s" id="sv"></span></div>
+</main>
+
+<main id="class" class="v">
+<button class="b g" data-a="home">→ بازگشت به صفحه اصلی</button>
+<h2 style="margin-top:12px">مدیریت کلاس</h2>
+<section class="cd"><div class="row" style="margin:0"><b>🏫 کلاس فعال:</b><select id="cs2" style="flex:1;width:auto"></select></div>
+<div class="row"><button class="b" data-a="cnew">+ کلاس جدید</button><button class="b g" data-a="cren">✏️ تغییر نام</button><button class="b g" data-a="cdel">🗑️ حذف کلاس</button></div></section>
+<div class="tabs" id="tb"></div><section class="cd" id="tbody"></section>
+<footer class="cd ft">✦ طراح آموزشی: <b>گروه تولید محتوای استان ایلام</b></footer>
+</main>
+
+<main id="gallery" class="v"><button class="b g" data-a="home">→ بازگشت</button><h2 style="margin-top:12px">🖼️ گالری</h2><div class="gl" id="gl"></div><p class="s" id="ge"></p></main>
+
+<script>
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const ld=(k,d)=>{try{return JSON.parse(localStorage.getItem(k))??d}catch(e){return d}};
+const sv=(k,v)=>{try{localStorage.setItem(k,JSON.stringify(v));return 1}catch(e){return 0}};
+let S=ld('tm_s',{p:{},g:0,cl:[],a:null,n:[],h:0});const save=()=>sv('tm_s',S);
+const uid=()=>Math.random().toString(36).slice(2,9),fa=n=>String(n).replace(/\d/g,d=>'۰۱۲۳۴۵۶۷۸۹'[d]);
+const G=['همه پایه‌ها','پایه اول','پایه دوم','پایه سوم','پایه چهارم','پایه پنجم','پایه ششم'];
+const today=()=>new Date(Date.now()-new Date().getTimezoneOffset()*6e4).toISOString().slice(0,10);
+function toast(t){const e=document.createElement('div');e.className='tt';e.textContent=t;document.body.append(e);setTimeout(()=>e.remove(),2200)}
+function modal(h){const m=document.createElement('div');m.className='mo';m.innerHTML='<div class="bx">'+h+'</div>';m.onclick=e=>{if(e.target==m)m.remove()};document.body.append(m);return m}
+const askText=(t,d='',ml=0)=>new Promise(r=>{const m=modal(`<h3>${t}</h3>${ml?`<textarea id="ai" rows="5">${esc(d)}</textarea>`:`<input id="ai" value="${esc(d)}">`}<div class="row"><button class="b" id="ok">تأیید</button><button class="b g" id="no">انصراف</button></div>`);const i=m.querySelector('#ai');i.focus();const f=v=>{m.remove();r(v)};m.querySelector('#ok').onclick=()=>f(i.value.trim());m.querySelector('#no').onclick=()=>f(null);if(!ml)i.onkeydown=e=>{if(e.key=='Enter')f(i.value.trim())}});
+const askYes=t=>new Promise(r=>{const m=modal(`<h3>${t}</h3><div class="row"><button class="b" id="ok">بله</button><button class="b g" id="no">خیر</button></div>`);m.querySelector('#ok').onclick=()=>{m.remove();r(1)};m.querySelector('#no').onclick=()=>{m.remove();r(0)}});
+async function saveFile(name,blob){let d=null;try{d=await claude.use('downloads')}catch(e){}
+ if(d){try{await d.save({filename:name,data:new Uint8Array(await blob.arrayBuffer())});toast('ذخیره شد ✓');return}catch(e){if(e&&e.code=='declined')return}}
+ const u=URL.createObjectURL(blob);try{const a=document.createElement('a');a.href=u;a.download=name;document.body.append(a);a.click();a.remove()}catch(e){}
+ modal(`<h3>پیش‌نمایش و ذخیره</h3>${blob.type.startsWith('video')?`<video src="${u}" controls playsinline></video>`:blob.type.startsWith('image')?`<img src="${u}">`:''}<p class="s">اگر دانلود خودکار انجام نشد، دکمه‌ی زیر را بزنید یا روی تصویر نگه دارید و «ذخیره» را انتخاب کنید.</p><a class="b" href="${u}" download="${name}">⬇ دانلود</a>`)}
+
+/* ---------- navigation ---------- */
+function go(v){$$('.v').forEach(e=>e.classList.toggle('on',e.id==v));if(location.hash!='#'+v)location.hash=v;if(v=='class')rC();if(v=='gallery')rG();if(v=='board')setTimeout(()=>{fit();render()},50);if(v=='home')rH();scrollTo(0,0)}
+addEventListener('hashchange',()=>{const v=location.hash.slice(1);if($('#'+v)&&$('#'+v).classList.contains('v'))go(v)});
+/* ---------- home ---------- */
+const cl=()=>S.cl.find(c=>c.id==S.a);
+function rH(){const p=S.p;$('#hi').textContent='سلام آموزگار گرامی، '+(p.n||'معلم عزیز')+'!';
+ $('#hs').textContent=[p.c,G[S.g||0],p.y].filter(Boolean).join(' · ');
+ $('#hc').textContent=fa(S.h);
+ $('#gs').innerHTML=G.map((g,i)=>`<option value="${i}"${i==S.g?' selected':''}>${g}</option>`).join('');
+ $('#nl').innerHTML=S.n.length?S.n.map((n,i)=>`<div class="li"><input type="checkbox" style="width:22px" data-a="ntg" data-i="${i}" ${n.d?'checked':''}><span class="n" style="${n.d?'text-decoration:line-through;opacity:.6':''}">${esc(n.t)}</span><button class="b g sb" data-a="ndl" data-i="${i}">✕</button></div>`).join(''):'<p class="s">هنوز یادداشتی برای امروز ثبت نشده است.</p>';
+ const c=cl();$('#qc').textContent=c?'کلاس فعال: '+c.n+' ('+G[c.g||0]+')':'هنوز کلاسی ساخته نشده است؛ از «مدیریت کلاس» شروع کنید.';
+ const pts=c?Object.values(c.pt||{}).reduce((a,b)=>a+b,0):0;
+ $('#qs').innerHTML=[['دانش‌آموز',c?c.st.length:0],['پرسش کلاسی (امتیاز)',pts],['تکلیف ثبت‌شده',c?c.hw.length:0],['جلسات حضور و غیاب',c?Object.keys(c.at||{}).length:0]].map(x=>`<div class="st"><b>${fa(x[1])}</b>${x[0]}</div>`).join('');
+ tick()}
+function tick(){$('#dt').textContent='📅 '+new Intl.DateTimeFormat('fa-IR-u-ca-persian',{dateStyle:'full',timeStyle:'short'}).format(new Date())}setInterval(tick,30000);
+/* ---------- class management ---------- */
+let T='st';const TABS=[['st','👤 دانش‌آموزان'],['at','✅ حضور و غیاب'],['hw','📒 تکالیف'],['qa','📝 پرسش کلاسی'],['gp','🎲 گروه‌بندی'],['rp','📊 گزارش']];
+function rC(){const L=S.cl.filter(c=>!S.g||c.g==S.g);
+ $('#cs2').innerHTML=L.length?L.map(c=>`<option value="${c.id}"${c.id==S.a?' selected':''}>${esc(c.n)} (${fa(c.st.length)} نفر)</option>`).join(''):'<option value="">— کلاسی نیست —</option>';
+ if(L.length&&!L.find(c=>c.id==S.a)){S.a=L[0].id;save()}
+ $('#tb').innerHTML=TABS.map(t=>`<button class="b ${t[0]==T?'on':'g'}" data-a="tab" data-t="${t[0]}">${t[1]}</button>`).join('');
+ const c=cl(),B=$('#tbody');if(!c){B.innerHTML='<p class="s">برای شروع یک کلاس جدید بسازید.</p>';return}
+ if(T=='st')B.innerHTML=`<div class="row" style="margin:0"><input id="si" placeholder="نام دانش‌آموز را بنویسید و Enter بزنید"><button class="b" data-a="sadd">افزودن</button></div><div class="row"><button class="b g" data-a="sbulk">◂ افزودن گروهی (هر نام در یک سطر)</button></div>`+c.st.map(s=>`<div class="li"><span class="av">${esc(s.n[0]||'؟')}</span><span class="n">${esc(s.n)}</span><button class="b g sb" data-a="srep" data-s="${s.id}">📜</button><button class="b g sb" data-a="sren" data-s="${s.id}">✏️</button><button class="b g sb" data-a="sdel" data-s="${s.id}">✕</button></div>`).join('')+`<p class="s">تعداد دانش‌آموزان «${esc(c.n)}»: ${fa(c.st.length)} نفر</p><div class="row"><button class="b g" data-a="cclr">🧹 پاک کردن حضور و غیاب، تکالیف و پرسش‌ها (نام‌ها می‌مانند)</button><button class="b g" data-a="sall">🗑️ حذف کامل دانش‌آموزان این کلاس</button></div>`;
+ if(T=='at'){const d=$('#ad')?.value||today();const a=(c.at[d]=c.at[d]||{});B.innerHTML=`<input type="date" id="ad" value="${d}" data-a="adate">`+c.st.map(s=>{const v=a[s.id]||0;return`<div class="li"><span class="n">${esc(s.n)}</span><button class="b ${v==1?'on':'g'} sb" data-a="att" data-s="${s.id}" data-v="1">ح</button><button class="b ${v==2?'r':'g'} sb" data-a="att" data-s="${s.id}" data-v="2">غ</button><button class="b ${v==3?'on':'g'} sb" style="${v==3?'background:#f59e0b':''}" data-a="att" data-s="${s.id}" data-v="3">ت</button></div>`}).join('')+`<p class="s">ح = حاضر · غ = غایب · ت = تأخیر — حاضر: ${fa(Object.values(a).filter(x=>x==1).length)} / غایب: ${fa(Object.values(a).filter(x=>x==2).length)}</p>`}
+ if(T=='hw')B.innerHTML=`<div class="row" style="margin:0"><input id="hi2" placeholder="عنوان تکلیف؛ مثلاً صفحه ۴۵ ریاضی"><button class="b" data-a="hadd">+ ثبت</button></div>`+c.hw.map(h=>`<div class="li" style="display:block"><b>${esc(h.t)}</b> <button class="b g sb" data-a="hdel" data-h="${h.id}">✕</button><div class="row">${c.st.map(s=>`<button class="b ${h.d[s.id]?'on':'g'}" data-a="htg" data-h="${h.id}" data-s="${s.id}">${h.d[s.id]?'✓ ':''}${esc(s.n)}</button>`).join('')}</div></div>`).join('')||'<p class="s">تکلیفی ثبت نشده است.</p>';
+ if(T=='qa')B.innerHTML='<p class="s">برای هر پاسخ درست یا مشارکت، امتیاز بدهید.</p>'+c.st.map(s=>`<div class="li"><span class="n">${esc(s.n)}</span><button class="b g sb" data-a="pt" data-s="${s.id}" data-v="-1">−</button><b style="min-width:30px;text-align:center">${fa(c.pt[s.id]||0)}</b><button class="b on sb" data-a="pt" data-s="${s.id}" data-v="1">+</button></div>`).join('');
+ if(T=='gp')B.innerHTML=`<div class="row" style="margin:0"><input id="gn" type="number" min="2" max="12" value="4" style="max-width:100px"><span>گروه</span><button class="b" data-a="grp">🎲 گروه‌بندی تصادفی</button></div><div id="gr"></div>`;
+ if(T=='rp')B.innerHTML=`<div style="overflow-x:auto"><table><tr><th>نام</th><th>ح</th><th>غ</th><th>ت</th><th>تکلیف</th><th>امتیاز</th></tr>${c.st.map(s=>{const r=rep(c,s);return`<tr><td>${esc(s.n)}</td><td>${fa(r[0])}</td><td>${fa(r[1])}</td><td>${fa(r[2])}</td><td>${fa(r[3])}/${fa(c.hw.length)}</td><td>${fa(r[4])}</td></tr>`}).join('')}</table></div><div class="row"><button class="b" data-a="csv">📥 خروجی اکسل (CSV)</button></div>`}
+function rep(c,s){let a=[0,0,0];Object.values(c.at).forEach(d=>{const v=d[s.id];if(v)a[v-1]++});return[...a,c.hw.filter(h=>h.d[s.id]).length,c.pt[s.id]||0]}
+const DB=()=>new Promise((res,rej)=>{try{const q=indexedDB.open('tm_gal',1);q.onupgradeneeded=()=>q.result.createObjectStore('f',{keyPath:'id'});q.onsuccess=()=>res(q.result);q.onerror=()=>rej(q.error)}catch(e){rej(e)}});
+const MEM=[];
+const gPut=async(blob,k)=>{try{const d=await DB(),id=uid(),buf=await blob.arrayBuffer();await new Promise((r,j)=>{const t=d.transaction('f','readwrite');t.objectStore('f').put({id,k,t:Date.now(),buf,type:blob.type});t.oncomplete=r;t.onerror=()=>j(t.error);t.onabort=()=>j(t.error)});const g=await new Promise(r=>{const q=d.transaction('f').objectStore('f').get(id);q.onsuccess=()=>r(q.result);q.onerror=()=>r(null)});if(g&&g.buf&&g.buf.byteLength)return 1;throw 0}catch(e){MEM.push({id:uid(),k,t:Date.now(),b:blob});return 2}};
+const gAll=async()=>{let a=[];try{const d=await DB();a=await new Promise((r,j)=>{const q=d.transaction('f').objectStore('f').getAll();q.onsuccess=()=>r(q.result.map(x=>({...x,b:x.buf?new Blob([x.buf],{type:x.type}):x.b})));q.onerror=j})}catch(e){}return [...MEM,...a].sort((x,y)=>y.t-x.t)};
+const gDel=async id=>{const i=MEM.findIndex(x=>x.id==id);if(i>=0)MEM.splice(i,1);try{const d=await DB();d.transaction('f','readwrite').objectStore('f').delete(id)}catch(e){}};
+let GU=[];
+async function rG(){GU.forEach(u=>URL.revokeObjectURL(u));GU=[];const g=await gAll();
+ $('#gl').innerHTML=g.map(x=>{const u=URL.createObjectURL(x.b);GU.push(u);return `<div>${x.k=='v'?`<video src="${u}" controls playsinline preload="metadata"></video>`:`<img src="${u}">`}<div class="row"><button class="b g sb" data-a="gdl" data-id="${x.id}">⬇ ذخیره</button><button class="b g sb" data-a="gdel" data-id="${x.id}">✕</button></div></div>`}).join('');
+ $$('#gl video').forEach(v=>v.onloadedmetadata=()=>{if(v.duration===Infinity){v.currentTime=1e101;v.ontimeupdate=()=>{v.ontimeupdate=null;v.currentTime=0}}});
+ $('#ge').textContent=g.length?'':'هنوز چیزی ذخیره نشده است؛ از تخته دکمه‌ی «ذخیره» یا «ضبط صفحه» را بزنید.'}
+/* ---------- whiteboard ---------- */
+const cv=$('#cv'),cx=cv.getContext('2d');cv.width=1200;cv.height=1700;
+const W={pg:ld('tm_b',null)||[{o:[],u:[],r:[]}],i:0,tool:'pen',c:'#1e293b',w:4,bg:'grid',cur:null,lz:null,rec:null};
+W.pg.forEach(p=>{p.u=[];p.r=[]});const pg=()=>W.pg[W.i];
+const COL=['#1e293b','#dc2626','#2563eb','#16a34a','#f59e0b','#c9a7f5','#f2b79a','#9fd3b5','#ee9d9d','#9fb4ee','#9ca3af'];
+$('#cs').innerHTML='<button class="b g" data-a="pal" style="padding:6px 12px">🎨 پالت رنگ <span id="cur" class="cl" style="display:inline-block;width:22px;height:22px;vertical-align:middle;background:#1e293b;margin-inline-start:6px"></span></button>'+COL.slice(0,8).map((c,i)=>`<span class="cl${i?'':' on'}" style="background:${c}" data-a="col" data-c="${c}"></span>`).join('');
+const TL=[['hand','✋'],['sel','↖'],['pen','✏️'],['hl','🖍️'],['er','🧽'],['tx','T'],['l','╱'],['a','➚'],['r','▭'],['o','◯'],['tr','△'],['ru','📏'],['lz','☀️'],['box','🧰']];
+$('#tc').innerHTML=TL.map(t=>`<button data-a="tool" data-t="${t[0]}" class="${t[0]=='pen'?'on':''}">${t[1]}</button>`).join('');
+function fit(){const w=$('#cw').clientWidth-16;cv.style.height=(w*1700/1200*($('#cw').classList.contains('wide')?1.8:1))+'px'}
+function draw(o){cx.save();cx.lineCap=cx.lineJoin='round';cx.strokeStyle=cx.fillStyle=o.c;cx.lineWidth=o.w;cx.globalAlpha=o.a||1;
+ if(o.t=='p'){cx.beginPath();o.p.forEach((q,i)=>i?cx.lineTo(q[0],q[1]):cx.moveTo(q[0],q[1]));if(o.p.length==1)cx.lineTo(o.p[0][0]+.1,o.p[0][1]);cx.stroke()}
+ else if(o.t=='tx'){cx.font=o.z+'px '+o.f;cx.direction='rtl';cx.textAlign='right';o.s.split('\n').forEach((l,i)=>cx.fillText(l,o.x,o.y+i*o.z*1.4))}
+ else{const{x1,y1,x2,y2}=o;cx.beginPath();
+  if(o.t=='l'||o.t=='a'||o.t=='ru'){cx.moveTo(x1,y1);cx.lineTo(x2,y2);cx.stroke();
+   if(o.t=='a'){const a=Math.atan2(y2-y1,x2-x1),h=16+o.w*2;cx.beginPath();cx.moveTo(x2,y2);cx.lineTo(x2-h*Math.cos(a-.45),y2-h*Math.sin(a-.45));cx.moveTo(x2,y2);cx.lineTo(x2-h*Math.cos(a+.45),y2-h*Math.sin(a+.45));cx.stroke()}
+   if(o.t=='ru'){cx.font='24px Vazirmatn';cx.textAlign='center';cx.fillText(fa((Math.hypot(x2-x1,y2-y1)/40).toFixed(1)).replace('.','٫')+' cm',(x1+x2)/2,(y1+y2)/2-12)}}
+  else if(o.t=='r')cx.strokeRect(x1,y1,x2-x1,y2-y1);
+  else if(o.t=='o'){cx.ellipse((x1+x2)/2,(y1+y2)/2,Math.abs(x2-x1)/2,Math.abs(y2-y1)/2,0,0,7);cx.stroke()}
+  else if(o.t=='tr'){cx.moveTo((x1+x2)/2,y1);cx.lineTo(x2,y2);cx.lineTo(x1,y2);cx.closePath();cx.stroke()}}
+ cx.restore()}
+function bb(o){if(o.t=='p'){const X=o.p.map(q=>q[0]),Y=o.p.map(q=>q[1]);return[Math.min(...X),Math.min(...Y),Math.max(...X),Math.max(...Y)]}
+ if(o.t=='tx'){const L=o.s.split('\n'),w=Math.max(...L.map(l=>l.length))*o.z*.6;return[o.x-w,o.y-o.z,o.x,o.y+(L.length-1)*o.z*1.4+o.z*.3]}
+ return[Math.min(o.x1,o.x2),Math.min(o.y1,o.y2),Math.max(o.x1,o.x2),Math.max(o.y1,o.y2)]}
+function hit(o,x,y,p,full){if(o.t=='p')return o.p.some(q=>Math.hypot(q[0]-x,q[1]-y)<p+o.w);
+ const b=bb(o);if(x<b[0]-p||x>b[2]+p||y<b[1]-p||y>b[3]+p)return 0;
+ if(full||o.t=='tx')return 1;
+ if(o.t=='l'||o.t=='a'||o.t=='ru'){const dx=o.x2-o.x1,dy=o.y2-o.y1,L=dx*dx+dy*dy||1,t=Math.max(0,Math.min(1,((x-o.x1)*dx+(y-o.y1)*dy)/L));return Math.hypot(o.x1+t*dx-x,o.y1+t*dy-y)<p}
+ return x<b[0]+p||x>b[2]-p||y<b[1]+p||y>b[3]-p}
+function mv(o,dx,dy){if(o.t=='p')o.p.forEach(q=>{q[0]+=dx;q[1]+=dy});else if(o.t=='tx'){o.x+=dx;o.y+=dy}else{o.x1+=dx;o.x2+=dx;o.y1+=dy;o.y2+=dy}}
+function render(){cx.save();cx.fillStyle='#fff';cx.fillRect(0,0,1200,1700);
+ if(W.bg!='plain'){cx.strokeStyle='#e3e8f0';cx.lineWidth=1.5;cx.beginPath();if(W.bg=='grid')for(let x=0;x<1200;x+=40){cx.moveTo(x,0);cx.lineTo(x,1700)}for(let y=0;y<1700;y+=40){cx.moveTo(0,y);cx.lineTo(1200,y)}cx.stroke()}
+ cx.restore();pg().o.forEach(draw);if(W.cur)draw(W.cur);
+ if(W.lz){cx.save();cx.fillStyle='rgba(255,40,40,.9)';cx.shadowColor='red';cx.shadowBlur=35;cx.beginPath();cx.arc(W.lz.x,W.lz.y,16,0,7);cx.fill();cx.restore()}
+ $('#pn').textContent=fa(W.i+1)+'/'+fa(W.pg.length)}
+let sT;function persist(){clearTimeout(sT);sT=setTimeout(()=>{$('#sv').textContent=sv('tm_b',W.pg.map(p=>({o:p.o})))?'✓ ذخیره شد':'';},500)}
+const snap=()=>{const p=pg();p.u.push(JSON.stringify(p.o));if(p.u.length>40)p.u.shift();p.r=[]};
+const pos=e=>{const r=cv.getBoundingClientRect();return{x:(e.clientX-r.left)*1200/r.width,y:(e.clientY-r.top)*1700/r.height}};
+cv.onpointerdown=e=>{if(W.tool=='hand')return;e.preventDefault();cv.setPointerCapture(e.pointerId);const q=pos(e),t=W.tool;W.s=q;W.dn=1;
+ if(t=='pen'||t=='hl'){snap();W.cur={t:'p',p:[[q.x,q.y]],c:W.c,w:t=='hl'?W.w*4+12:W.w,a:t=='hl'?.35:1}}
+ else if(t=='er'){snap();er(q)}
+ else if(t=='tx'){W.dn=0;askText('متن را بنویسید','',1).then(s=>{if(s){snap();pg().o.push({t:'tx',x:q.x,y:q.y,s,c:W.c,z:28+W.w*3,f:$('#fn').value});render();persist()}})}
+ else if(t=='sel'){W.m=[...pg().o].reverse().find(o=>hit(o,q.x,q.y,18,1))||null;if(W.m)snap()}
+ else if(t=='lz')W.lz=q;
+ else{snap();W.cur={t,x1:q.x,y1:q.y,x2:q.x,y2:q.y,c:W.c,w:W.w}}
+ render()};
+function er(q){pg().o=pg().o.filter(o=>!hit(o,q.x,q.y,24))}
+cv.onpointermove=e=>{if(!W.dn)return;const q=pos(e),t=W.tool;
+ if(W.cur&&W.cur.t=='p')W.cur.p.push([q.x,q.y]);else if(W.cur){W.cur.x2=q.x;W.cur.y2=q.y}
+ else if(t=='er')er(q);else if(t=='sel'&&W.m){mv(W.m,q.x-W.s.x,q.y-W.s.y);W.s=q}else if(t=='lz')W.lz=q;render()};
+cv.onpointerup=cv.onpointercancel=()=>{if(!W.dn)return;W.dn=0;if(W.cur){pg().o.push(W.cur);W.cur=null}W.m=null;if(W.tool=='lz')setTimeout(()=>{if(!W.dn){W.lz=null;render()}},900);render();persist()};
+function snapshotURL(scale,type,q){const c=document.createElement('canvas');c.width=1200*scale;c.height=1700*scale;c.getContext('2d').drawImage(cv,0,0,c.width,c.height);return new Promise(r=>c.toBlob(r,type,q))}
+const blobURL=b=>new Promise(r=>{const f=new FileReader();f.onload=()=>r(f.result);f.readAsDataURL(b)});
+async function saveBoard(){render();const full=await snapshotURL(1,'image/png');
+ const gr=await gPut(full,'i');toast(gr==1?'در گالری برنامه ذخیره شد ✓':'ذخیره‌ی دائمی در گالری برنامه ممکن نشد؛ فایل را دانلود کنید');
+ await saveFile('board-'+Date.now()+'.png',full)}
+async function rec(){const b=$('#rb');
+ if(W.rec){W.rec.stop();return}
+ if(!window.MediaRecorder||!cv.captureStream){toast('مرورگر شما از ضبط پشتیبانی نمی‌کند');return}
+ const st=cv.captureStream(30);try{const a=await navigator.mediaDevices.getUserMedia({audio:{echoCancellation:true,noiseSuppression:true}});a.getAudioTracks().forEach(t=>st.addTrack(t))}catch(e){if(!await askYes('میکروفون فعال نشد'+(e&&e.name?' ('+e.name+')':'')+'. اگر پنجره‌ی اجازه‌ی میکروفون آمد «اجازه بده» را بزنید؛ اگر نیامد، لینک برنامه را در مرورگر Chrome باز کنید. ضبط بدون صدا انجام شود؟')){st.getTracks().forEach(t=>t.stop());return}}
+ const mt=['video/webm;codecs=vp9,opus','video/webm','video/mp4'].find(m=>MediaRecorder.isTypeSupported(m))||'';const ch=[];
+ const r=new MediaRecorder(st,mt?{mimeType:mt}:{});W.rec=r;r.ondataavailable=e=>e.data.size&&ch.push(e.data);
+ let s=0;const iv=setInterval(()=>{s++;b.textContent='⏹ '+fa(Math.floor(s/60))+':'+fa(String(s%60).padStart(2,'0'));render()},1000);
+ r.onstop=()=>{clearInterval(iv);st.getTracks().forEach(t=>t.stop());W.rec=null;b.classList.remove('rec');b.textContent='⏺ ضبط صفحه';const bl=new Blob(ch,{type:r.mimeType||'video/webm'});finRec(bl)};
+ r.start(1000);(function lp(){if(W.rec){render();requestAnimationFrame(lp)}})();b.classList.add('rec');b.textContent='⏹ ۰:۰۰'}
+/* ---------- timer / random / groups ---------- */
+async function finRec(bl){if(!bl.size){toast('ویدیو خالی بود؛ دوباره ضبط کنید');return}
+ const ok=await gPut(bl,'v'),n='board-'+Date.now()+(bl.type.includes('mp4')?'.mp4':'.webm'),u=URL.createObjectURL(bl);
+ const m=modal(`<h3>${ok==1?'✅ ویدیو در گالری برنامه ذخیره شد':'⚠️ ذخیره‌ی دائمی در گالری برنامه ممکن نشد؛ ویدیو فقط تا بستن برنامه می‌ماند. حتماً «ذخیره در گوشی» را بزنید'}</h3><video src="${u}" controls playsinline></video><div class="row"><button class="b" id="d1">⬇ ذخیره در گوشی</button><button class="b g" id="d2">🖼️ باز کردن گالری</button></div><p class="s">اگر دکمه‌ی ذخیره کار نکرد، از منوی ⋮ پخش‌کننده «دانلود» را بزنید.</p>`);
+ const v=m.querySelector('video');v.onloadedmetadata=()=>{if(v.duration===Infinity){v.currentTime=1e101;v.ontimeupdate=()=>{v.ontimeupdate=null;v.currentTime=0}}};
+ m.querySelector('#d1').onclick=()=>saveFile(n,bl);m.querySelector('#d2').onclick=()=>{m.remove();go('gallery')}}
+function timer(){let t=0,iv;const m=modal(`<h3>⏱️ تایمر کلاس</h3><div id="tv" style="font-size:54px;font-weight:900;text-align:center">۰۰:۰۰</div><div class="row" style="justify-content:center">${[1,3,5,10,15].map(x=>`<button class="b g" data-m="${x}">${fa(x)} دقیقه</button>`).join('')}</div><div class="row" style="justify-content:center"><button class="b r" id="x">توقف</button></div>`);
+ const sh=()=>m.querySelector('#tv').textContent=fa(String(Math.floor(t/60)).padStart(2,'0'))+':'+fa(String(t%60).padStart(2,'0'));
+ m.querySelectorAll('[data-m]').forEach(b=>b.onclick=()=>{clearInterval(iv);t=b.dataset.m*60;sh();iv=setInterval(()=>{t--;sh();if(t<=0){clearInterval(iv);beep();toast('⏰ زمان تمام شد')}},1000)});
+ m.querySelector('#x').onclick=()=>{clearInterval(iv);m.remove()}}
+function beep(){try{const a=new AudioContext(),o=a.createOscillator();o.connect(a.destination);o.frequency.value=880;o.start();setTimeout(()=>o.stop(),900)}catch(e){}}
+function rand(){const c=cl();if(!c||!c.st.length){toast('ابتدا در مدیریت کلاس دانش‌آموز اضافه کنید');return}
+ const m=modal(`<h3>🎲 انتخاب تصادفی</h3><div id="rn" style="font-size:34px;font-weight:900;text-align:center;padding:20px">؟</div><div class="row" style="justify-content:center"><button class="b" id="go">انتخاب کن!</button></div>`);
+ m.querySelector('#go').onclick=()=>{let n=0;const iv=setInterval(()=>{m.querySelector('#rn').textContent=c.st[Math.floor(Math.random()*c.st.length)].n;if(++n>18){clearInterval(iv);beep()}},80)}}
+/* ---------- actions ---------- */
+const PAL=['#000000','#1e293b','#475569','#9ca3af','#ffffff','#7f1d1d','#dc2626','#f97316','#f59e0b','#facc15','#84cc16','#16a34a','#059669','#14b8a6','#06b6d4','#0ea5e9','#2563eb','#4f46e5','#7c3aed','#c026d3','#ec4899','#f43f5e','#78350f','#a16207','#c9a7f5','#f2b79a','#9fd3b5','#ee9d9d','#9fb4ee','#fde68a','#bbf7d0','#bae6fd'];
+function setCol(c){W.c=c;$$('#cs .cl[data-c]').forEach(x=>x.classList.toggle('on',x.dataset.c==c));const u=$('#cur');if(u)u.style.background=c}
+function pal(){const m=modal(`<h3>🎨 پالت رنگ</h3><div style="display:grid;grid-template-columns:repeat(8,1fr);gap:10px">${PAL.map(c=>`<span class="cl${c==W.c?' on':''}" style="background:${c};width:100%;aspect-ratio:1;height:auto" data-c="${c}"></span>`).join('')}</div><div class="row"><label>رنگ دلخواه:</label><input type="color" id="pc" value="${/^#[0-9a-f]{6}$/i.test(W.c)?W.c:'#000000'}" style="width:70px;height:44px;padding:2px"><button class="b" id="ok">تأیید</button></div>`);
+ m.addEventListener('click',e=>{const c=e.target.dataset&&e.target.dataset.c;if(c){setCol(c);m.remove()}});m.querySelector('#pc').oninput=e=>setCol(e.target.value);m.querySelector('#ok').onclick=()=>m.remove()}
+const stu=id=>cl().st.find(s=>s.id==id);
+const A={
+home:()=>go('home'),go:e=>go(e.dataset.v),fs:()=>{try{document.fullscreenElement?document.exitFullscreen():document.documentElement.requestFullscreen()}catch(e){}},
+notes:()=>{go('home');setTimeout(()=>$('#ni').scrollIntoView({behavior:'smooth',block:'center'}),80)},
+heart:()=>{S.h++;save();$('#hc').textContent=fa(S.h)},theme:()=>{const r=document.documentElement,d=r.dataset.theme=='dark'||(!r.dataset.theme&&matchMedia('(prefers-color-scheme:dark)').matches);r.dataset.theme=d?'light':'dark'},
+prof:async()=>{const m=modal(`<h3>مشخصات</h3><input id="p1" placeholder="نام شما" value="${esc(S.p.n||'')}"><div class="row"><input id="p2" placeholder="کلاس / مدرسه" value="${esc(S.p.c||'')}"><input id="p3" placeholder="سال تحصیلی" value="${esc(S.p.y||'')}"></div><div class="row"><button class="b" id="ok">ذخیره</button></div>`);m.querySelector('#ok').onclick=()=>{S.p={n:m.querySelector('#p1').value.trim(),c:m.querySelector('#p2').value.trim(),y:m.querySelector('#p3').value.trim()};save();m.remove();rH()}},
+nadd:()=>{const v=$('#ni').value.trim();if(v){S.n.push({t:v,d:0});save();rH()}},ntg:e=>{S.n[e.dataset.i].d^=1;save();rH()},ndl:e=>{S.n.splice(e.dataset.i,1);save();rH()},nclr:()=>{S.n=S.n.filter(n=>!n.d);save();rH()},
+timer,rand,
+tool:e=>{const t=e.dataset.t;if(t=='box')return box();W.tool=t;$$('#tc button').forEach(b=>b.classList.toggle('on',b.dataset.t==t));cv.classList.toggle('pan',t=='hand')},
+col:e=>setCol(e.dataset.c),pal,
+undo:()=>{const p=pg();if(p.u.length){p.r.push(JSON.stringify(p.o));p.o=JSON.parse(p.u.pop());render();persist()}},redo:()=>{const p=pg();if(p.r.length){p.u.push(JSON.stringify(p.o));p.o=JSON.parse(p.r.pop());render();persist()}},
+save:saveBoard,rec,pp:()=>{if(W.i>0){W.i--;render()}},np:()=>{if(W.i<W.pg.length-1){W.i++;render()}},addp:()=>{W.pg.push({o:[],u:[],r:[]});W.i=W.pg.length-1;render();persist()},
+wide:()=>{$('#cw').classList.toggle('wide');fit()},pan:()=>A.tool({dataset:{t:'hand'}}),
+gdl:async e=>{const x=(await gAll()).find(g=>g.id==e.dataset.id);if(x)saveFile('board-'+x.t+(x.k=='v'?(x.b.type.includes('mp4')?'.mp4':'.webm'):'.png'),x.b)},gdel:async e=>{await gDel(e.dataset.id);rG()},
+tab:e=>{T=e.dataset.t;rC()},
+cnew:async()=>{const n=await askText('نام کلاس جدید','کلاس '+(G[S.g||1]));if(n){const c={id:uid(),n,g:S.g||0,st:[],at:{},hw:[],pt:{}};S.cl.push(c);S.a=c.id;save();rC()}},
+cren:async()=>{const c=cl();if(!c)return;const n=await askText('نام جدید',c.n);if(n){c.n=n;save();rC()}},
+cdel:async()=>{const c=cl();if(c&&await askYes('کلاس «'+esc(c.n)+'» حذف شود؟')){S.cl=S.cl.filter(x=>x!=c);S.a=S.cl[0]?.id||null;save();rC()}},
+sadd:()=>{const v=$('#si').value.trim();if(v){cl().st.push({id:uid(),n:v});save();rC();$('#si').focus()}},
+sbulk:async()=>{const t=await askText('هر نام در یک سطر','',1);if(t){t.split('\n').map(x=>x.trim()).filter(Boolean).forEach(n=>cl().st.push({id:uid(),n}));save();rC()}},
+sren:async e=>{const s=stu(e.dataset.s),n=await askText('ویرایش نام',s.n);if(n){s.n=n;save();rC()}},
+sdel:async e=>{const c=cl(),s=stu(e.dataset.s);if(await askYes('«'+esc(s.n)+'» حذف شود؟')){c.st=c.st.filter(x=>x!=s);save();rC()}},
+sall:async()=>{if(await askYes('همه‌ی دانش‌آموزان این کلاس حذف شوند؟')){const c=cl();c.st=[];c.at={};c.pt={};c.hw.forEach(h=>h.d={});save();rC()}},
+cclr:async()=>{if(await askYes('حضور و غیاب، تکالیف و پرسش‌ها پاک شود؟')){const c=cl();c.at={};c.pt={};c.hw=[];save();rC()}},
+srep:e=>{const c=cl(),s=stu(e.dataset.s),r=rep(c,s);modal(`<h3>📜 گزارش ${esc(s.n)}</h3><p>حاضر: ${fa(r[0])} · غایب: ${fa(r[1])} · تأخیر: ${fa(r[2])}</p><p>تکالیف انجام‌شده: ${fa(r[3])} از ${fa(c.hw.length)}</p><p>امتیاز پرسش کلاسی: ${fa(r[4])}</p>`)},
+adate:()=>rC(),att:e=>{const c=cl(),d=$('#ad').value,a=(c.at[d]=c.at[d]||{});a[e.dataset.s]=a[e.dataset.s]==e.dataset.v?0:+e.dataset.v;save();rC()},
+hadd:()=>{const v=$('#hi2').value.trim();if(v){cl().hw.push({id:uid(),t:v,d:{}});save();rC()}},hdel:e=>{const c=cl();c.hw=c.hw.filter(h=>h.id!=e.dataset.h);save();rC()},htg:e=>{const h=cl().hw.find(h=>h.id==e.dataset.h);h.d[e.dataset.s]=h.d[e.dataset.s]?0:1;save();rC()},
+pt:e=>{const c=cl(),s=e.dataset.s;c.pt[s]=Math.max(0,(c.pt[s]||0)+ +e.dataset.v);save();rC()},
+grp:()=>{const c=cl(),n=Math.max(2,Math.min(12,+$('#gn').value||2)),L=[...c.st].sort(()=>Math.random()-.5),g=Array.from({length:n},()=>[]);L.forEach((s,i)=>g[i%n].push(s.n));$('#gr').innerHTML=g.map((x,i)=>`<div class="li" style="display:block"><b>گروه ${fa(i+1)}</b><div class="s">${x.map(esc).join('، ')||'—'}</div></div>`).join('')},
+csv:()=>{const c=cl(),q=v=>'"'+String(v).replace(/"/g,'""')+'"',rows=[['نام','حاضر','غایب','تأخیر','تکالیف انجام‌شده','امتیاز پرسش'],...c.st.map(s=>[s.n,...rep(c,s)])];saveFile('class-report.csv',new Blob(['\ufeff'+rows.map(r=>r.map(q).join(',')).join('\n')],{type:'text/csv'}))}
+};
+function box(){const m=modal(`<h3>🧰 تنظیمات تخته</h3><label class="s">ضخامت قلم</label><input type="range" id="bw" min="2" max="20" value="${W.w}"><label class="s">پس‌زمینه</label><select id="bg"><option value="grid">شطرنجی</option><option value="lines">خط‌دار</option><option value="plain">سفید</option></select><div class="row"><button class="b g" id="bu">↶ بازگشت</button><button class="b g" id="br">↷ جلو</button><button class="b r" id="bc">🗑️ پاک‌کردن صفحه</button></div>`);
+ m.querySelector('#bg').value=W.bg;m.querySelector('#bw').oninput=e=>W.w=+e.target.value;m.querySelector('#bg').onchange=e=>{W.bg=e.target.value;render()};
+ m.querySelector('#bu').onclick=A.undo;m.querySelector('#br').onclick=A.redo;m.querySelector('#bc').onclick=()=>{snap();pg().o=[];render();persist();m.remove()}}
+document.addEventListener('click',e=>{const t=e.target.closest('[data-a]');if(t&&A[t.dataset.a]&&t.tagName!='INPUT'&&t.tagName!='SELECT')A[t.dataset.a](t)});
+document.addEventListener('change',e=>{const t=e.target;if(t.id=='gs'){S.g=+t.value;save();rH()}if(t.id=='cs2'){S.a=t.value;save();rC()}if(t.dataset.a=='ntg')A.ntg(t);if(t.dataset.a=='adate')A.adate()});
+document.addEventListener('keydown',e=>{if(e.key=='Enter'){if(e.target.id=='ni')A.nadd();if(e.target.id=='si')A.sadd();if(e.target.id=='hi2')A.hadd()}});
+addEventListener('resize',()=>{fit();render()});
+rH();fit();render();{const v=location.hash.slice(1);if(['board','class','gallery'].includes(v))go(v)}
+</script>
+</body>
+</html>
